@@ -15,4 +15,5 @@ Last Week we Finally got git to work with our unity project, it turns out we had
 From now we will be working on the controller for the character and merge the character into the environment
 
 # 08/03/19 Dear Diary
-Last Week we did the finishing touches on our character and environment and merged them. James made a start on the controller for the character to work on gestures for android. We are currently working on the same version of the project now that it is merged
+Last Week we did the finishing touches on our character and environment and merged them. James made a start on the controller for the character to work on gestures for android. We are currently working on the same version of the project now that it is merged.
+From now, we are going to finish working on the controller and the dynamically generate the environment for the game.
