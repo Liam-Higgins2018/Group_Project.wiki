@@ -25,3 +25,4 @@ Last Week James made the controller for the arrow keys on the PC which he applie
 Last week James got a way to detect swipes on a touch screen device, so when the player swipes in a direction the character will move in that direction. Next week James will make the code to get the character to move once those gestures happen.
 
 # 26/04/19 Dear Diary
+Last week James wrote the code to get the character to move when the screen is swiped and James connected the speed his character is running at, with Liam's score script so that when he levels up the speed increases. James also was having trouble with creating an apk file. I was getting errors about variables that work when the code was run but would throw an error when he tried to make the apk file to install in on android, but he later found an alternative solution online. There were a lot  of merge conflicts we had to fix. We ended up breaking the project a couple times before we got the hang of merging correctly.
