@@ -1,4 +1,4 @@
-Our plan for this project is to make an endless runner game, where if you hit into an obstacle on the track you lose one of 3 lives. If you lose all three lives its game over.
+Our plan for this project is to make an endless runner game, where if you hit into an obstacle on the track you lose one of 4 lives. If you lose all three lives its game over.
 
 We will divide the project out in 2 parts for the start, James will work on getting the character working and Liam will work on the environment. 
 Once we have a basic character and environment, James will work on the running animation for the character and the controller that is capable for gestures on a touch screen. Liam will work on getting the environment obstacle animations working and the script to dynamically regenerate the running track as the character runs.
